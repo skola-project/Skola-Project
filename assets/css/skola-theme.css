@@ -1,0 +1,55 @@
+/* Skola palette applied to the AGPL-3.0 Material 3 Expressive site styles. */
+:root {
+  color-scheme: dark;
+  --md-sys-color-primary: #ff6873;
+  --md-sys-color-on-primary: #43000e;
+  --md-sys-color-primary-container: #8e001e;
+  --md-sys-color-on-primary-container: #ffdadd;
+  --md-sys-color-secondary: #f2b5bc;
+  --md-sys-color-on-secondary: #4b252a;
+  --md-sys-color-secondary-container: #653b40;
+  --md-sys-color-on-secondary-container: #ffdadd;
+  --md-sys-color-tertiary: #d3b6ff;
+  --md-sys-color-on-tertiary: #39136b;
+  --md-sys-color-tertiary-container: #512b84;
+  --md-sys-color-on-tertiary-container: #eadcff;
+  --md-sys-color-surface: #0b080d;
+  --md-sys-color-on-surface: #f2edf4;
+  --md-sys-color-on-surface-variant: #d0c5d3;
+  --md-sys-color-surface-dim: #0b080d;
+  --md-sys-color-surface-bright: #39313c;
+  --md-sys-color-surface-container-lowest: #060408;
+  --md-sys-color-surface-container-low: #151018;
+  --md-sys-color-surface-container: #1b151f;
+  --md-sys-color-surface-container-high: #241e28;
+  --md-sys-color-surface-container-highest: #302934;
+  --md-sys-color-outline: #998e9d;
+  --md-sys-color-outline-variant: #514854;
+  --md-sys-color-inverse-surface: #f2edf4;
+  --md-sys-color-inverse-on-surface: #302934;
+  --md-sys-color-inverse-primary: #8e001e;
+  --md-sys-color-primary-fixed: #ffdadd;
+  --md-sys-color-primary-fixed-dim: #ffb2b9;
+  --md-sys-color-on-primary-fixed: #41000d;
+  --md-sys-color-tertiary-fixed: #eadcff;
+  --md-sys-color-on-tertiary-fixed: #250058;
+  --aura-brand: #ff5365;
+  --md-ref-typeface-brand: Ubuntu, system-ui, sans-serif;
+  --md-ref-typeface-plain: Ubuntu, system-ui, sans-serif;
+}
+.scene-glow { background: radial-gradient(circle, rgba(255,83,101,.35), rgba(255,83,101,0) 70%); }
+.scene-ring { border-color: rgba(255,83,101,.3); }
+.scene-ring-b { border-color: rgba(137,65,194,.28); }
+.scene-ring-c { border-color: rgba(255,83,101,.2); }
+.scene-screen { background: radial-gradient(closest-side, rgba(255,255,255,.82), rgba(255,83,101,.4) 55%, rgba(255,83,101,0) 100%); }
+.scene-spark { background: radial-gradient(circle,#fff 0 22%,#ff5365 46%,rgba(255,83,101,0) 72%); }
+.scene-flash { background: radial-gradient(circle, #fff 0 22%, #ff5365 46%, rgba(255,83,101,0) 72%); }
+.scene-skola-logo { position:absolute; z-index:5; left:45%; top:43%; width:18%; height:auto; transform:rotate(-17deg); filter:drop-shadow(0 1px 2px #45000a); pointer-events:none; }
+.skola-splash { left:7%; top:27%; width:57%; height:53%; border-radius:36% 58% 42% 49% / 49% 38% 60% 48%; background:linear-gradient(145deg,#ff7c84,#ff4b60); transform:translate3d(var(--bx,0px),var(--by,0px),40px) scale(.4); opacity:0; filter:drop-shadow(0 22px 28px rgba(46,10,58,.24)); }
+.scene[data-state="live"] .skola-splash { animation:scene-box-in 1.2s var(--md-sys-motion-easing-emphasized-decelerate) forwards,scene-box-float 6.4s ease-in-out 1.2s infinite; }
+.skola-kimih { position:absolute; z-index:4; left:47%; top:3%; width:19%; height:auto; transform:rotate(8deg); filter:drop-shadow(0 8px 8px #0005); animation:scene-box-float 6.4s ease-in-out 1.2s infinite; }
+.home-hero .grad { background-image:linear-gradient(100deg,#ff6873,#d3b6ff,#ff5365); }
+@media (prefers-color-scheme: light) {
+  :root { color-scheme: dark; }
+}
+@media (max-width: 700px) { .scene-skola-logo { left:45%; top:43%; } .skola-splash { left:6%; width:62%; } .skola-kimih { left:47%; width:19%; } }
